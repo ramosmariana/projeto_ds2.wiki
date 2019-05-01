@@ -17,9 +17,9 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 Regras de Negócio de Caso de Uso
 	
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Regras%20de%20neg%C3%B3cio.JPG)
 
 
+Caso de Uso
 
-
-
-![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Caso%20de%20Uso.png)
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Caso%20de%20Uso_v2.png)
