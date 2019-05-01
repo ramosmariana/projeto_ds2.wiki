@@ -1,4 +1,4 @@
-                                      #  APLICATIVO SOS BELEZA
+# APLICATIVO SOS BELEZA
 O aplicativo onde você encontra o profissional de beleza que está pronto para te atender.
 
 ***
