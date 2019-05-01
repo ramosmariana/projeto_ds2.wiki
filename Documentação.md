@@ -6,6 +6,8 @@ O aplicativo onde você encontra o profissional de beleza que está pronto para 
 
 ### Objetivo do Documento
 Este documento tem como objetivo definir e descrever os requisitos do aplicativo e-service _"SOS BELEZA"_.
+***
+
 Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais e não, premissas de projeto, exceções e outros fatores que dão a compreensão geral sobre o empreendimento.
 
 
