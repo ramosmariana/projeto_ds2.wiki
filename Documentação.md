@@ -34,6 +34,8 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 ![](https://github.com/ramosmariana/projeto_ds2/blob/master/UC001_FA.JPG)
 
+### Diagrama de Sequencia
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Sequencia%20Cadastrar%20no%20aplicativo.png)
 
 ***
 
@@ -49,6 +51,11 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 ![](https://github.com/ramosmariana/projeto_ds2/blob/master/UC002_FA_2.JPG)
 
 
+### Diagrama de Sequencia
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Sequencia%20-%20Solicitar%20Vinculo%20ao%20Aplicativo.png)
+
+
+
 ***
 
 ### Casos de Mostrar Orçamento
@@ -59,6 +66,9 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 ![](https://github.com/ramosmariana/projeto_ds2/blob/master/UC003_FA.JPG)
 
+
+### Diagrama de Sequencia
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20sequencia%20-%20Mostrar%20or%C3%A7amento.png)
 
 ***
 
