@@ -15,7 +15,7 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 ***
 ## Diagrama de Classes de Projeto
-![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Classes%20de%20Projeto_v1.png)
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Classes%20de%20Projeto_v2.png)
 
 ***
 
@@ -72,7 +72,7 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 
 ### Diagrama de Sequencia
-![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20sequencia%20-%20Mostrar%20or%C3%A7amento.png)
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/enviarOrcamento.png)
 
 ***
 
