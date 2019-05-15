@@ -14,6 +14,10 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 
 ***
+## Diagrama de Classes de Projeto
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Classes%20de%20Projeto_v1.png)
+
+***
 
 ## Regras de Negócio de Caso de Uso
 	
@@ -24,7 +28,7 @@ Apresentando assim, o comportamento do sistema em detalhes, quesitos funcionais 
 
 ## Caso de Uso
 
-![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Caso%20de%20Uso_v3.png)
+![](https://github.com/ramosmariana/projeto_ds2/blob/master/Diagrama%20de%20Caso%20de%20Uso_v4.png)
 
 ### Casos de Cadastrar no aplicativo
 
